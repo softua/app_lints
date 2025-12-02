@@ -1,0 +1,28 @@
+{
+  "roots": [
+    "app_lints"
+  ],
+  "packages": [
+    {
+      "name": "app_lints",
+      "version": "1.0.0",
+      "dependencies": [
+        "flutter_lints"
+      ],
+      "devDependencies": []
+    },
+    {
+      "name": "flutter_lints",
+      "version": "6.0.0",
+      "dependencies": [
+        "lints"
+      ]
+    },
+    {
+      "name": "lints",
+      "version": "6.0.0",
+      "dependencies": []
+    }
+  ],
+  "configVersion": 1
+}
